@@ -7,15 +7,16 @@ Supported versions will receive security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
+| 6.4.0   |         YES        |
 | 6.3.2   |         YES        |
 | 6.3.1   |         YES        |
 | 6.3.0   |         YES        |
 | 6.2.0   |         YES        |
-| 6.1.0   |         YES        |
-| 6.0.0   |         YES        |
-| 5.4.1b  |         YES        |
-| 5.4.0b  |         YES        |
-| 5.3.8   |         YES        |
+| 6.1.0   |         NO         |
+| 6.0.0   |         NO         |
+| 5.4.1b  |         NO         |
+| 5.4.0b  |         NO         |
+| 5.3.8   |         NO         |
 | 5.3.7   |         NO         |
 | 5.3.6   |         NO         |
 | 5.2.4   |         NO         |
