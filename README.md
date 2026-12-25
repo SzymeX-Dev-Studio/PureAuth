@@ -26,6 +26,7 @@ Built for **Paper/Purpur offline-mode servers**, with dedicated modules for **Ve
 - 💾 Scheduled backups with configurable retention
 - 🧩 Optional PlaceholderAPI integration
 - 🌍 Editable English and Polish messages
+- 🛡️ Security Guard An advanced post-authentication security system that detects suspicious administrative activity, enforces additional identity verification, and protects your server against compromised accounts.
 
 ## 🔐 Flexible authentication
 
@@ -82,6 +83,22 @@ Give administrators a controlled workflow for player inspections:
 - Enforce an inspection-area radius
 - Apply a persistent restriction after disconnecting during an inspection
 - Clear the inspection and restore the player’s state
+
+## 🛡️ Security Guard – Advanced Account Protection
+
+Security Guard introduces an additional layer of security that remains active even after successful authentication. It intelligently analyzes administrative activity and requires additional identity verification whenever potentially dangerous behavior is detected. Designed to minimize the impact of compromised accounts and prevent unauthorized administrative actions.
+
+Key features:
+
+* Suspicious Activity Detection – Detects unusual patterns of administrative command execution.
+* Inactivity Protection – Requires identity verification when administrative activity resumes after prolonged inactivity.
+* Sensitive Command Protection – Prevents unauthorized execution of critical server commands, including shutdowns and restarts.
+* Multi-Stage Verification – Combines password authentication, distinct TOTP codes, and Premium account verification for offline connections.
+* Automatic Account Lockdown – Blocks account access and invalidates trusted sessions after three failed verification attempts.
+* Time-Limited Authorization – Grants temporary, single-use approval for sensitive operations.
+* Persistent Security Tracking – Stores security activity, verification attempts, and account restrictions in the database.
+* LuckPerms Integration – Intelligently classifies potentially dangerous commands using permissions and command metadata.
+* Permission-Based Protection – Allows server owners to choose which accounts are protected by Security Guard.
 
 ## ⚙️ Configuration & administration
 
