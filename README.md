@@ -1,5 +1,3 @@
----
-
 # 🔐 PureAuth
 
 **A configurable authentication system for Minecraft servers and networks.**
