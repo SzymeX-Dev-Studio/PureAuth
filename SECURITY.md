@@ -7,6 +7,7 @@ Supported versions will receive security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
+| 6.4.1   |         YES        |
 | 6.4.0   |         YES        |
 | 6.3.2   |         YES        |
 | 6.3.1   |         YES        |
