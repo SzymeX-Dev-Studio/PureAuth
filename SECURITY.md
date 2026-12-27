@@ -12,7 +12,7 @@ Supported versions will receive security updates.
 | 6.3.2   |         YES        |
 | 6.3.1   |         YES        |
 | 6.3.0   |         YES        |
-| 6.2.0   |         YES        |
+| 6.2.0   |         NO         |
 | 6.1.0   |         NO         |
 | 6.0.0   |         NO         |
 | 5.4.1b  |         NO         |
