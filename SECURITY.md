@@ -40,7 +40,25 @@ Supported versions will receive security updates.
 
 ## Reporting a Vulnerability
 
-If you find a bug or a security vulnerability in the plugin, 
-you can report it in the Issues section by clicking "New Issue" and selecting "Type: BUG" and "Labels: SECURITY". 
-Describe the vulnerability and click "Create". 
-Once submitted, the vulnerability will be fixed in the current or future supported versions of the PureAuth plugin.
+If you discover a security vulnerability in PureAuth, please report it privately using GitHub’s Private Vulnerability Reporting system.
+
+To submit a security vulnerability report:
+
+1. Navigate to the PureAuth GitHub repository.
+2. Open the Issues tab.
+3. Click New issue.
+4. Select Report a security vulnerability.
+5. Complete all required fields and provide as much relevant information as possible.
+6. Click Submit report.
+
+Your report should include:
+
+* A detailed description of the vulnerability.
+* The affected version(s) of PureAuth.
+* Steps to reproduce the vulnerability.
+* A proof of concept (if available).
+* The potential security impact.
+
+# **Do not report security vulnerabilities through public GitHub Issues or other public channels. Please keep vulnerability details confidential until the issue has been resolved and public disclosure has been coordinated with SzymeX Dev Studio.**
+
+All submitted security reports will be reviewed by the project maintainers.
