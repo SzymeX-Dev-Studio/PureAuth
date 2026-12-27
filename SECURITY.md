@@ -59,6 +59,7 @@ Your report should include:
 * A proof of concept (if available).
 * The potential security impact.
 
-# **Do not report security vulnerabilities through public GitHub Issues or other public channels. Please keep vulnerability details confidential until the issue has been resolved and public disclosure has been coordinated with SzymeX Dev Studio.**
+> [!IMPORTANT]
+> Do not report security vulnerabilities through public GitHub Issues or other public channels. Please keep vulnerability details confidential until the issue has been resolved and public disclosure has been coordinated with SzymeX Dev Studio.
 
 All submitted security reports will be reviewed by the project maintainers.
