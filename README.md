@@ -24,7 +24,7 @@ Built for **Paper/Purpur servers**, with dedicated modules for **Velocity** and 
 - 💾 Scheduled backups with configurable retention
 - 🧩 Optional PlaceholderAPI integration
 - 🌍 Editable English and Polish messages
-- 🛡️ Security Guard An advanced post-authentication security system that detects suspicious administrative activity, enforces additional identity verification, and protects your server against compromised accounts.
+- 🛡️ Security Guard - An advanced post-authentication security system that detects suspicious administrative activity, enforces additional identity verification, and protects your server against compromised accounts.
 
 ## 🔐 Flexible authentication
 
