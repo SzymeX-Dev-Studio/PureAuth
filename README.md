@@ -4,7 +4,7 @@
 
 Protect player accounts with password or PIN login, two-factor authentication, account recovery and progressive account locks. PureAuth brings together account protection, proxy synchronization and administration tools, with editable English and Polish messages.
 
-Built for **Paper/Purpur offline-mode servers**, with dedicated modules for **Velocity** and **BungeeCord**.
+Built for **Paper/Purpur servers**, with dedicated modules for **Velocity** and **BungeeCord**.
 
 ## ✨ Features at a glance
 
@@ -15,7 +15,7 @@ Built for **Paper/Purpur offline-mode servers**, with dedicated modules for **Ve
 - 🔑 Account recovery through security questions
 - ⏳ Progressive temporary and permanent account locks
 - 👻 Player hiding and interaction restrictions before authentication
-- 💎 Optional Premium Auto-Login with a same-IP requirement
+- 💎 Automatic login for players with a verified Mojang session (WiP)
 - 🔄 Short reconnect sessions tied to the player’s IP and account security state
 - 🌐 Proxy synchronization and Redis network support
 - ⚖️ Fair Play Guard for administrator-led player inspections
@@ -60,8 +60,6 @@ Players can configure a security question and use it to recover their account. S
 
 Optional reconnect sessions reduce repeated logins. Sessions are checked against the player’s IP and account security state, so security changes invalidate older sessions.
 
-Premium Auto-Login is also available, with a configurable same-IP requirement.
-
 ## 🌐 Server networks
 
 PureAuth includes separate modules for **Paper/Purpur**, **Velocity** and **BungeeCord**.
@@ -91,7 +89,7 @@ Key features:
 * Suspicious Activity Detection – Detects unusual patterns of administrative command execution.
 * Inactivity Protection – Requires identity verification when administrative activity resumes after prolonged inactivity.
 * Sensitive Command Protection – Prevents unauthorized execution of critical server commands, including shutdowns and restarts.
-* Multi-Stage Verification – Combines password authentication, distinct TOTP codes, and Premium account verification for offline connections.
+* Multi-Stage Verification – Combines password authentication, distinct TOTP codes, and Mojang account verification.
 * Automatic Account Lockdown – Blocks account access and invalidates trusted sessions after three failed verification attempts.
 * Time-Limited Authorization – Grants temporary, single-use approval for sensitive operations.
 * Persistent Security Tracking – Stores security activity, verification attempts, and account restrictions in the database.
