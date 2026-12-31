@@ -25,6 +25,10 @@ Built for **Paper/Purpur servers**, with dedicated modules for **Velocity** and 
 - 🧩 Optional PlaceholderAPI integration
 - 🌍 Editable English and Polish messages
 - 🛡️ Security Guard - An advanced post-authentication security system that detects suspicious administrative activity, enforces additional identity verification, and protects your server against compromised accounts.
+- 📦 Migration Manager for importing accounts from AuthMe Reloaded, nLogin, LibreLogin and OpeNLogin
+- 📊 Security Analytics for comprehensive system health and security audits
+- 🖥️ GUI Manager with an interactive administration panel
+- 🪟 Minecraft Dialogs for native authentication and administration interfaces
 
 ## 🔐 Flexible authentication
 
