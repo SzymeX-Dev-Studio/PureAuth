@@ -15,7 +15,7 @@ Built for **Paper/Purpur servers**, with dedicated modules for **Velocity** and 
 - 🔑 Account recovery through security questions
 - ⏳ Progressive temporary and permanent account locks
 - 👻 Player hiding and interaction restrictions before authentication
-- 💎 Automatic login for players with a verified Mojang session (WiP)
+- 💎 Automatic login for players with a verified Mojang session
 - 🔄 Short reconnect sessions tied to the player’s IP and account security state
 - 🌐 Proxy synchronization and Redis network support
 - ⚖️ Fair Play Guard for administrator-led player inspections
