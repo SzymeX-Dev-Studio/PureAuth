@@ -1,0 +1,40 @@
+Wed Dec 30 16:39:59 UTC 2026
+Linux 6.18.64 x86_64
+CPU(s):                                  3
+On-line CPU(s) list:                     0-2
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+Hypervisor vendor:                       KVM
+cpu.max
+200000 100000
+cpu.weight
+100
+cpuset.cpus.effective
+0-2
+memory.max
+8589934592
+memory.high
+max
+memory.swap.max
+max
+pids.max
+max
+memory.events
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+NOFILE 16384
+Size Used Avail
+7.9G 7.3G 224M
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Corretto-25.0.5.1.2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Corretto-25.0.5.1.2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+3.12.14 3.53.1 7.2.2 OpenSSL 3.5.8 25 Aug 2026
+83838188699cb2837e55b890fb1a1d39ad0710285ed633fbf9fc14e9f47ce078  paper.jar
+720cb4cd6194bdb9ef53d547d754a37c2453fb284ad232a61ae99f7be3b3252f  versions/1.21.7/paper-1.21.7.jar
+f559bad1effa0eaa00f44191d13512dcce962f271186043ed7ee1c10f39f36cf  plugins/LuckPerms.jar
+c7cd8aee7084b6380cc9aae9ada0318f847e8632c7d9b358a0a380980ebeb4c0  bungeecord/pureauth-bungeecord-7.0.0-R.jar
+83bbb1ac49b2fb2069341df650d2f4a56da27b22f034638be4808b594b560f45  paper/pureauth-paper-7.0.0-R.jar
+10cf3719a3512232ad2ee8d50b4179faea15a2275d3bf760a27f49d7ed05933d  velocity/pureauth-velocity-7.0.0-R.jar
