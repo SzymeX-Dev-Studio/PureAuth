@@ -26,6 +26,66 @@ Your report should include:
 
 All submitted security reports will be reviewed by the project maintainers.
 
+## Security Patch and Disclosure Policy
+
+### Security Patch Distribution
+
+When a security vulnerability is reported and confirmed in a supported version of PureAuth, a dedicated security patch will be released exclusively for the affected version identified in the vulnerability report.
+
+- Dedicated security patches are provided only for versions listed as supported in this security policy.
+- Other previously released versions will not automatically receive the same security patch, even if they are listed as supported.
+- The security fix will also be incorporated into the next applicable release of the latest PureAuth version as part of the standard update process.
+- Unsupported versions are not eligible for dedicated security patches.
+
+### Security Patch Versioning
+
+Dedicated security patches use a four-component versioning format:
+
+`MAJOR.MINOR.PATCH.SECURITY`
+
+The fourth component represents the security patch revision for a specific version.
+
+For example, if a vulnerability is reported in PureAuth 6.3.2:
+
+- `6.3.2.1` — First dedicated security patch for version 6.3.2.
+- `6.3.2.2` — Second dedicated security patch for version 6.3.2.
+- `7.0.1` — Standard update incorporating the security fix, assuming 7.0.0 is the latest release.
+
+Intermediate versions, such as 6.4.0 and 6.4.1, will not automatically receive dedicated security patches.
+
+### Distribution Channels
+
+Dedicated security patches for older supported versions are distributed exclusively through GitHub Releases.
+
+Modrinth will continue to receive standard releases of PureAuth, including updates to the latest version that incorporate security fixes.
+
+Dedicated security patches for older versions will not be published on Modrinth.
+
+### Coordinated Vulnerability Disclosure
+
+All confirmed security vulnerability reports will remain private until all required updates addressing the reported vulnerability have been publicly released.
+
+This includes:
+
+- The dedicated security patch for the reported supported version, where applicable.
+- The next applicable standard release of the latest PureAuth version incorporating the security fix.
+
+Once all required updates have been publicly released, a 48-hour disclosure period will begin.
+
+The vulnerability report will be made public after this 48-hour period has elapsed.
+
+The purpose of this period is to provide server administrators with additional time to update their installations before technical details of the vulnerability become publicly available.
+
+If any required update has not yet been released, the vulnerability report will remain private.
+
+### Security Patch Release Notes
+
+During the private disclosure period, release notes may reference the associated security advisory identifier without revealing technical details of the vulnerability.
+
+Detailed information about the vulnerability, affected components, and its impact will become publicly available once the coordinated disclosure process has been completed.
+
+Reporters must not publicly disclose the vulnerability before the official disclosure date unless explicit authorization has been granted by the PureAuth maintainers.
+
 
 ## Supported Versions
 
