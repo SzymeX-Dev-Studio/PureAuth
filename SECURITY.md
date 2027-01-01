@@ -30,12 +30,14 @@ All submitted security reports will be reviewed by the project maintainers.
 
 ### Security Patch Distribution
 
-When a security vulnerability is reported and confirmed in a supported version of PureAuth, a dedicated security patch will be released exclusively for the affected version identified in the vulnerability report.
+When a security vulnerability is reported and confirmed in a supported version of PureAuth, a dedicated security patch will be released exclusively for the affected supported version identified in the vulnerability report, where applicable.
 
 - Dedicated security patches are provided only for versions listed as supported in this security policy.
-- Other previously released versions will not automatically receive the same security patch, even if they are listed as supported.
+- Other previously released versions will not automatically receive dedicated security patches, even if they are listed as supported.
 - The security fix will also be incorporated into the next applicable release of the latest PureAuth version as part of the standard update process.
+- If the reported version is already the latest release, the security fix will be distributed through a standard update rather than a dedicated security patch.
 - Unsupported versions are not eligible for dedicated security patches.
+- Administrators using affected versions that do not receive a dedicated security patch are strongly encouraged to upgrade to a patched version.
 
 ### Security Patch Versioning
 
@@ -55,37 +57,63 @@ Intermediate versions, such as 6.4.0 and 6.4.1, will not automatically receive d
 
 ### Distribution Channels
 
-Dedicated security patches for older supported versions are distributed exclusively through GitHub Releases.
+Dedicated security patches for older supported versions are distributed exclusively through the official PureAuth GitHub repository.
 
-Modrinth will continue to receive standard releases of PureAuth, including updates to the latest version that incorporate security fixes.
+All dedicated security patches are available in the [Security Patches](./security-patches) directory, accessible through the Code section of the repository.
 
-Dedicated security patches for older versions will not be published on Modrinth.
+Each dedicated security patch will be associated with a corresponding version tag.
+
+The Security Patches directory provides information about available security patches, their corresponding base versions, associated security advisories, and download links.
+
+Dedicated security patches will not be published through GitHub Releases or Modrinth.
+
+GitHub Releases and Modrinth will continue to receive standard PureAuth releases, including updates to the latest version that incorporate security fixes.
+
+### Security Patch Announcements
+
+Announcements regarding the availability of dedicated security patches will be published through the Announcements category in GitHub Discussions.
+
+Each announcement will include:
+
+- The affected version for which the dedicated security patch is provided.
+- The security patch version.
+- A download link to the corresponding security patch.
+- The associated security advisory identifier, where applicable.
+
+During the private disclosure period, announcements will not reveal technical details of the vulnerability.
+
+Server administrators are encouraged to monitor official PureAuth announcements and install applicable security updates as soon as possible.
 
 ### Coordinated Vulnerability Disclosure
 
-All confirmed security vulnerability reports will remain private until all required updates addressing the reported vulnerability have been publicly released.
+All confirmed security vulnerability reports will remain private until all required updates addressing the reported vulnerability have been publicly released and the subsequent disclosure period has elapsed.
 
-This includes:
+Required updates include:
 
 - The dedicated security patch for the reported supported version, where applicable.
-- The next applicable standard release of the latest PureAuth version incorporating the security fix.
+- The next applicable standard release of the latest PureAuth version incorporating the security fix, where applicable.
 
 Once all required updates have been publicly released, a 48-hour disclosure period will begin.
 
-The vulnerability report will be made public after this 48-hour period has elapsed.
+The associated GitHub Security Advisory will be made public after this 48-hour period has elapsed.
 
 The purpose of this period is to provide server administrators with additional time to update their installations before technical details of the vulnerability become publicly available.
 
-If any required update has not yet been released, the vulnerability report will remain private.
+If any required update has not yet been released, the security advisory will remain private and the 48-hour disclosure period will not begin.
 
-### Security Patch Release Notes
+### Security Advisory Publication
 
-During the private disclosure period, release notes may reference the associated security advisory identifier without revealing technical details of the vulnerability.
+Once the coordinated disclosure process has been completed, the published security advisory will provide relevant information about the vulnerability, including:
 
-Detailed information about the vulnerability, affected components, and its impact will become publicly available once the coordinated disclosure process has been completed.
+- Affected versions.
+- Patched versions.
+- Affected components.
+- Technical details and security impact.
+- Available security patches and corresponding download links.
+
+During the private disclosure period, security patch announcements and standard release notes may reference the associated security advisory identifier without revealing technical details of the vulnerability.
 
 Reporters must not publicly disclose the vulnerability before the official disclosure date unless explicit authorization has been granted by the PureAuth maintainers.
-
 
 ## Supported Versions
 
